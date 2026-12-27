@@ -1,7 +1,7 @@
 {
-  "versionCode": 83,
-  "versionName": "4.6.22",
-  "apk": "https://github.com/esamharon58/rafeeq-tv-updates/releases/download/v4.6.22/Rafeeq-TV-v4.6.22.apk",
-  "sha256": "7d5ee2eb150058595bdd37a8b98102af400b95c4878522e03926ba02a90e8aad",
-  "notes": "رفيق التلفاز/السيارة 4.6.22: إصلاح قنوات التحديث (قبول روابط مستودع esamharon58/rafeeq-tv-updates، مقارنة النسخة الحالية، إظهار خطأ الفحص الأصلي بنصه) وزر فحص قنوات التحديث أصليًا، مع القرآن بالخلفية وتثبيت المواقيت."
+  "versionCode": 84,
+  "versionName": "4.6.23",
+  "apk": "https://github.com/esamharon58/rafeeq-tv-updates/releases/download/v4.6.23/Rafeeq-TV-v4.6.23.apk",
+  "sha256": "7215fd1e517424606506f274daa43c9e4320eaa30d2bbc5df7b7d709f7bffd45",
+  "notes": "رفيق التلفاز/السيارة 4.6.23: إصلاح شامل: حذف الشاشة الذهبية وهيكل HTV نهائيًا، تنقّل ريموت أيقونة واحدة لكل ضغطة، تنزيل السورة بجسر أصلي خارج الواجهة مع تقدم وخطأ بنصه وتشغيل المنزّلة محليًا، وفحص قنوات يشمل mp3quran."
 }
