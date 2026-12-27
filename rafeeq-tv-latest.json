@@ -1,7 +1,7 @@
 {
-  "versionCode": 81,
-  "versionName": "4.6.20",
-  "apk": "https://github.com/esamharon58/rafeeq-tv-updates/releases/download/v4.6.20/Rafeeq-TV-v4.6.20.apk",
-  "sha256": "b1882b98da77f854f94ae4f7ac17cc4e9ba8ce1fb6df16c83672d4fd6ef19c3a",
-  "notes": "رفيق التلفاز/السيارة 4.6.20: إصلاح DEX وقناة تحديث GitHub العامة، مشغّل القرآن الأصلي."
+  "versionCode": 82,
+  "versionName": "4.6.21",
+  "apk": "https://github.com/esamharon58/rafeeq-tv-updates/releases/download/v4.6.21/Rafeeq-TV-v4.6.21.apk",
+  "sha256": "08bac4b360c44fb05626cbf03f112906ae5580fe6f3ad132155eb62a4c8c226b",
+  "notes": "رفيق التلفاز/السيارة 4.6.21: استمرار تشغيل القرآن بالخلفية مع شريط تحكم وأزرار عجلة، وتثبيت صفحة مواقيت الصلاة ضد الاهتزاز."
 }
